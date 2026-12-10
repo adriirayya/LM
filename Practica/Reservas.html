@@ -6,7 +6,7 @@
     <title>RumboNorte</title>
     <link rel="stylesheet" href="RumboNorte.css">
 </head>
-<body>
+<body class = "body-reservas">
     <header>
         <div class = "cabecera">
         <a class = "logo" href="RumboNorte.html"><span>✦ </span><b>Rumbo Norte</b></a>   
@@ -18,7 +18,89 @@
         </nav>
       
         </div>
-          <main>
-            
-        </main>
     </header>
+     <div class="main2">
+            <h3>EMPIEZA A PLANIFICAR</h3>
+            <h1>Solicita tu viaje</h1>
+            <p>Cuéntanos qué tienes en mente y prepararemos una propuesta para ti.</p>
+        </div>
+
+        <div class = "container-form">
+            
+            <h2> Datos Personales</h2>
+            <hr class = "linea">
+             <div class = "form-principal">
+            
+            <div class = "form1">
+                <form action="Reservas.html" method="post">
+                    <label for="nombre y apellidos">Nombre y apellidos:</label><br>
+                    <input class="form-control" type="text" id="nombre y apellidos" placeholder = "tunometecarasambichenam"nombre y apellidos" required><br><br>
+
+                    <label for="correo">Correo electrónico:</label> <br>
+                    <input class="form-control" type="email" id="correo electrónico" name="correo electrónico" placeholder = "sixseven@domoinio.tumama" required><br><br>
+
+            </div>
+            <div class = "form2">
+                 <label for="DNI">DNI:</label><br>
+                    <input class="form-control" type="text" id="DNI" name="DNI" placeholder = "12345678A" required pattern ="[0-9]{8}[A-Za-z]"><br><br>
+                     <label for="telefono">Teléfono:</label><br>
+                    <input class="form-control" type="text" id="telefono" name="telefono" placeholder = "123456789" required pattern ="[0-9]{9}"><br><br>
+
+
+            </div>
+        </div>
+
+         <h2 class = "nose2"> Detalles del viaje </h2>
+             <hr class = "linea">
+             <div class = "form-principal2">
+            
+            <div class = "form1">
+                <form action="Reservas.html" method="post">
+                    <label for="destino">Destino de interés</label><br>
+                    <select class="form-control" id="destino" name="destino" required>
+                        <option value="">Selecciona un destino</option>
+                        <option value="1">nooose</option>
+                        <option value="2">xd</option>
+                        <option value="3">ya veré</option>
+                    </select><br><br>
+
+                    <label for="viajeros">Número de viajeros</label> <br>
+                    <input class="form-control" type="number" id="viajeros" name="viajeros" placeholder = "Número de personas" required><br><br>
+
+            </div>
+            <div class = "form2">
+                 <label for="fecha-salida">Fecha aproximada de salida:</label><br>
+                    <input class="form-control" type="date" id="fecha-salida" name="fecha-salida" placeholder = "dd/mm/yyyy" required><br><br>
+                     <label for="presupuesto">Presupuesto por persona:</label><br>
+                    <select class="form-control" id="presupuesto" name="presupuesto" required>
+                        <option value="">Selecciona un presupuesto</option>
+                        <option value="1">€0 - €500</option>
+                        <option value="2">€500 - €1000</option>
+                        <option value="3">€1000+</option>
+                    </select><br><br>
+
+
+            </div>
+        </div>
+
+         <h3 class = "nose3"> Horario preferido para contactar </h3>
+             <div class = "form-principal2">
+            
+            <div class = "form1">
+                <form action="Reservas.html" method="post">
+                    <div class ="enlinea">
+
+                   <input class="form-control2" type="radio" id="mañana" name="mañana"required><br><br>
+                    <label for="horario">Mañana (9 a 14)</label> 
+
+                     <input class="form-control3" type="radio" id="Tarde" name="Tarde"required><br><br>
+                    <label for="horario2">Tarde (15 a 20)</label> 
+
+                </div>
+            </div>
+        </div>
+
+        </div>
+</body>
+
+      
